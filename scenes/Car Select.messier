@@ -1,0 +1,6774 @@
+{
+  "format": "messier-scene",
+  "version": 3,
+  "settings": {
+    "ambientColor": [
+      0.55,
+      0.62,
+      0.75
+    ],
+    "ambientIntensity": 0.18,
+    "background": [
+      0.06,
+      0.062,
+      0.065
+    ],
+    "exposure": 1.05,
+    "shadowDistance": 40,
+    "shadowCascades": 4,
+    "uiHeight": 720,
+    "sky": {
+      "mode": "gradient",
+      "top": [
+        0.01,
+        0.012,
+        0.025
+      ],
+      "horizon": [
+        0.05,
+        0.04,
+        0.07
+      ],
+      "ground": [
+        0.01,
+        0.01,
+        0.012
+      ],
+      "sunSize": 0,
+      "sunGlow": 0,
+      "intensity": 1,
+      "rotation": 0,
+      "lighting": 0.5
+    },
+    "post": {
+      "antialiasing": "msaa",
+      "bloom": 0.5,
+      "bloomThreshold": 1.3,
+      "bloomScatter": 0.65
+    },
+    "physics": {
+      "gravity": [
+        0,
+        -9.81,
+        0
+      ],
+      "iterations": 4
+    }
+  },
+  "objects": [
+    {
+      "name": "Showroom Camera",
+      "position": [
+        -0.8,
+        2,
+        7.4
+      ],
+      "rotation": [
+        -0.07213617678048169,
+        0.09310815764766983,
+        0.0067637017491221,
+        0.9930163620593573
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "camera": {
+        "projection": "perspective",
+        "fovDeg": 55,
+        "orthoSize": 5,
+        "near": 0.1,
+        "far": 600,
+        "priority": 10
+      }
+    },
+    {
+      "name": "Floor",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        8,
+        1,
+        8
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "plane",
+        "args": [
+          10,
+          1
+        ]
+      },
+      "material": {
+        "name": "Showroom Floor",
+        "baseColor": [
+          0.03,
+          0.03,
+          0.035,
+          1
+        ],
+        "metallic": 0.5,
+        "roughness": 0.18,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Lineup",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Kestrel RS",
+          "position": [
+            -7,
+            0.24,
+            0
+          ],
+          "rotation": [
+            0,
+            0.9537169507482269,
+            0,
+            -0.3007057995042731
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "children": [
+            {
+              "name": "Body",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-kestrel",
+                "index": 0
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Cabin",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-kestrel",
+                "index": 1
+              },
+              "material": {
+                "name": "Glass",
+                "baseColor": [
+                  0.02,
+                  0.025,
+                  0.035,
+                  1
+                ],
+                "metallic": 0.3,
+                "roughness": 0.05,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Trim",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-kestrel",
+                "index": 2
+              },
+              "material": {
+                "name": "Trim",
+                "baseColor": [
+                  0.03,
+                  0.03,
+                  0.035,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.55,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Headlights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-kestrel",
+                "index": 3
+              },
+              "material": {
+                "name": "Headlights",
+                "baseColor": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.95,
+                  0.85
+                ],
+                "emissiveStrength": 4,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Taillights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-kestrel",
+                "index": 4
+              },
+              "material": {
+                "name": "Taillights",
+                "baseColor": [
+                  0.5,
+                  0,
+                  0,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.05,
+                  0.03
+                ],
+                "emissiveStrength": 3,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Spoiler",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-kestrel",
+                "index": 5
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Exhaust",
+              "position": [
+                0,
+                0.3,
+                2.15
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true
+            },
+            {
+              "name": "Wheel FL",
+              "position": [
+                -0.78,
+                0.33,
+                -1.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-kestrel",
+                    "index": 6
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-kestrel",
+                    "index": 7
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel FR",
+              "position": [
+                0.78,
+                0.33,
+                -1.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-kestrel",
+                    "index": 8
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-kestrel",
+                    "index": 9
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RL",
+              "position": [
+                -0.78,
+                0.33,
+                1.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-kestrel",
+                    "index": 10
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-kestrel",
+                    "index": 11
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RR",
+              "position": [
+                0.78,
+                0.33,
+                1.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-kestrel",
+                    "index": 12
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-kestrel",
+                    "index": 13
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vesper GT",
+          "position": [
+            0,
+            0.24,
+            0
+          ],
+          "rotation": [
+            0,
+            0.9537169507482269,
+            0,
+            -0.3007057995042731
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "children": [
+            {
+              "name": "Body",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-vesper",
+                "index": 0
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Cabin",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-vesper",
+                "index": 1
+              },
+              "material": {
+                "name": "Glass",
+                "baseColor": [
+                  0.02,
+                  0.025,
+                  0.035,
+                  1
+                ],
+                "metallic": 0.3,
+                "roughness": 0.05,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Trim",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-vesper",
+                "index": 2
+              },
+              "material": {
+                "name": "Trim",
+                "baseColor": [
+                  0.03,
+                  0.03,
+                  0.035,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.55,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Headlights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-vesper",
+                "index": 3
+              },
+              "material": {
+                "name": "Headlights",
+                "baseColor": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.95,
+                  0.85
+                ],
+                "emissiveStrength": 4,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Taillights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-vesper",
+                "index": 4
+              },
+              "material": {
+                "name": "Taillights",
+                "baseColor": [
+                  0.5,
+                  0,
+                  0,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.05,
+                  0.03
+                ],
+                "emissiveStrength": 3,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Spoiler",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-vesper",
+                "index": 5
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Exhaust",
+              "position": [
+                0,
+                0.3,
+                2.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true
+            },
+            {
+              "name": "Wheel FL",
+              "position": [
+                -0.82,
+                0.35,
+                -1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-vesper",
+                    "index": 6
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-vesper",
+                    "index": 7
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel FR",
+              "position": [
+                0.82,
+                0.35,
+                -1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-vesper",
+                    "index": 8
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-vesper",
+                    "index": 9
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RL",
+              "position": [
+                -0.82,
+                0.35,
+                1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-vesper",
+                    "index": 10
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-vesper",
+                    "index": 11
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RR",
+              "position": [
+                0.82,
+                0.35,
+                1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-vesper",
+                    "index": 12
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-vesper",
+                    "index": 13
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Brute V8",
+          "position": [
+            7,
+            0.24,
+            0
+          ],
+          "rotation": [
+            0,
+            0.9537169507482269,
+            0,
+            -0.3007057995042731
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "children": [
+            {
+              "name": "Body",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-brute",
+                "index": 0
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Cabin",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-brute",
+                "index": 1
+              },
+              "material": {
+                "name": "Glass",
+                "baseColor": [
+                  0.02,
+                  0.025,
+                  0.035,
+                  1
+                ],
+                "metallic": 0.3,
+                "roughness": 0.05,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Trim",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-brute",
+                "index": 2
+              },
+              "material": {
+                "name": "Trim",
+                "baseColor": [
+                  0.03,
+                  0.03,
+                  0.035,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.55,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Headlights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-brute",
+                "index": 3
+              },
+              "material": {
+                "name": "Headlights",
+                "baseColor": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.95,
+                  0.85
+                ],
+                "emissiveStrength": 4,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Taillights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-brute",
+                "index": 4
+              },
+              "material": {
+                "name": "Taillights",
+                "baseColor": [
+                  0.5,
+                  0,
+                  0,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.05,
+                  0.03
+                ],
+                "emissiveStrength": 3,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Spoiler",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-brute",
+                "index": 5
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Exhaust",
+              "position": [
+                0,
+                0.3,
+                2.5
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true
+            },
+            {
+              "name": "Wheel FL",
+              "position": [
+                -0.86,
+                0.37,
+                -1.425
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-brute",
+                    "index": 6
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-brute",
+                    "index": 7
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel FR",
+              "position": [
+                0.86,
+                0.37,
+                -1.425
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-brute",
+                    "index": 8
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-brute",
+                    "index": 9
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RL",
+              "position": [
+                -0.86,
+                0.37,
+                1.425
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-brute",
+                    "index": 10
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-brute",
+                    "index": 11
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RR",
+              "position": [
+                0.86,
+                0.37,
+                1.425
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-brute",
+                    "index": 12
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-brute",
+                    "index": 13
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nimbus E",
+          "position": [
+            14,
+            0.24,
+            0
+          ],
+          "rotation": [
+            0,
+            0.9537169507482269,
+            0,
+            -0.3007057995042731
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "children": [
+            {
+              "name": "Body",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-nimbus",
+                "index": 0
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Cabin",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-nimbus",
+                "index": 1
+              },
+              "material": {
+                "name": "Glass",
+                "baseColor": [
+                  0.02,
+                  0.025,
+                  0.035,
+                  1
+                ],
+                "metallic": 0.3,
+                "roughness": 0.05,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Trim",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-nimbus",
+                "index": 2
+              },
+              "material": {
+                "name": "Trim",
+                "baseColor": [
+                  0.03,
+                  0.03,
+                  0.035,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.55,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Headlights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-nimbus",
+                "index": 3
+              },
+              "material": {
+                "name": "Headlights",
+                "baseColor": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.95,
+                  0.85
+                ],
+                "emissiveStrength": 4,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Taillights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-nimbus",
+                "index": 4
+              },
+              "material": {
+                "name": "Taillights",
+                "baseColor": [
+                  0.5,
+                  0,
+                  0,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.05,
+                  0.03
+                ],
+                "emissiveStrength": 3,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Spoiler",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-nimbus",
+                "index": 5
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Exhaust",
+              "position": [
+                0,
+                0.3,
+                2.4
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true
+            },
+            {
+              "name": "Wheel FL",
+              "position": [
+                -0.84,
+                0.34,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-nimbus",
+                    "index": 6
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-nimbus",
+                    "index": 7
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel FR",
+              "position": [
+                0.84,
+                0.34,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-nimbus",
+                    "index": 8
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-nimbus",
+                    "index": 9
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RL",
+              "position": [
+                -0.84,
+                0.34,
+                1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-nimbus",
+                    "index": 10
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-nimbus",
+                    "index": 11
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RR",
+              "position": [
+                0.84,
+                0.34,
+                1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-nimbus",
+                    "index": 12
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-nimbus",
+                    "index": 13
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rook RX",
+          "position": [
+            21,
+            0.24,
+            0
+          ],
+          "rotation": [
+            0,
+            0.9537169507482269,
+            0,
+            -0.3007057995042731
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "children": [
+            {
+              "name": "Body",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-rook",
+                "index": 0
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Cabin",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-rook",
+                "index": 1
+              },
+              "material": {
+                "name": "Glass",
+                "baseColor": [
+                  0.02,
+                  0.025,
+                  0.035,
+                  1
+                ],
+                "metallic": 0.3,
+                "roughness": 0.05,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Trim",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-rook",
+                "index": 2
+              },
+              "material": {
+                "name": "Trim",
+                "baseColor": [
+                  0.03,
+                  0.03,
+                  0.035,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.55,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Headlights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-rook",
+                "index": 3
+              },
+              "material": {
+                "name": "Headlights",
+                "baseColor": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.95,
+                  0.85
+                ],
+                "emissiveStrength": 4,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Taillights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-rook",
+                "index": 4
+              },
+              "material": {
+                "name": "Taillights",
+                "baseColor": [
+                  0.5,
+                  0,
+                  0,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.05,
+                  0.03
+                ],
+                "emissiveStrength": 3,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Spoiler",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-rook",
+                "index": 5
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Exhaust",
+              "position": [
+                0,
+                0.3,
+                2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true
+            },
+            {
+              "name": "Wheel FL",
+              "position": [
+                -0.8,
+                0.36,
+                -1.225
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-rook",
+                    "index": 6
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-rook",
+                    "index": 7
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel FR",
+              "position": [
+                0.8,
+                0.36,
+                -1.225
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-rook",
+                    "index": 8
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-rook",
+                    "index": 9
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RL",
+              "position": [
+                -0.8,
+                0.36,
+                1.225
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-rook",
+                    "index": 10
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-rook",
+                    "index": 11
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RR",
+              "position": [
+                0.8,
+                0.36,
+                1.225
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-rook",
+                    "index": 12
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-rook",
+                    "index": 13
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Phantom 9",
+          "position": [
+            28,
+            0.24,
+            0
+          ],
+          "rotation": [
+            0,
+            0.9537169507482269,
+            0,
+            -0.3007057995042731
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "children": [
+            {
+              "name": "Body",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-phantom",
+                "index": 0
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Cabin",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-phantom",
+                "index": 1
+              },
+              "material": {
+                "name": "Glass",
+                "baseColor": [
+                  0.02,
+                  0.025,
+                  0.035,
+                  1
+                ],
+                "metallic": 0.3,
+                "roughness": 0.05,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Trim",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-phantom",
+                "index": 2
+              },
+              "material": {
+                "name": "Trim",
+                "baseColor": [
+                  0.03,
+                  0.03,
+                  0.035,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.55,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Headlights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-phantom",
+                "index": 3
+              },
+              "material": {
+                "name": "Headlights",
+                "baseColor": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.95,
+                  0.85
+                ],
+                "emissiveStrength": 4,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Taillights",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-phantom",
+                "index": 4
+              },
+              "material": {
+                "name": "Taillights",
+                "baseColor": [
+                  0.5,
+                  0,
+                  0,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6,
+                "emissive": [
+                  1,
+                  0.05,
+                  0.03
+                ],
+                "emissiveStrength": 3,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Spoiler",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "mesh": {
+                "asset": "car-phantom",
+                "index": 5
+              },
+              "material": {
+                "name": "Paint",
+                "baseColor": [
+                  0.5,
+                  0.5,
+                  0.52,
+                  1
+                ],
+                "metallic": 0.6,
+                "roughness": 0.28,
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "emissiveStrength": 1,
+                "normalScale": 1,
+                "occlusionStrength": 1,
+                "alphaCutoff": 0,
+                "doubleSided": false,
+                "unlit": false,
+                "blend": "opaque"
+              }
+            },
+            {
+              "name": "Exhaust",
+              "position": [
+                0,
+                0.3,
+                2.5500000000000003
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true
+            },
+            {
+              "name": "Wheel FL",
+              "position": [
+                -0.9,
+                0.36,
+                -1.4
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-phantom",
+                    "index": 6
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-phantom",
+                    "index": 7
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel FR",
+              "position": [
+                0.9,
+                0.36,
+                -1.4
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel FR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-phantom",
+                    "index": 8
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel FR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-phantom",
+                    "index": 9
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RL",
+              "position": [
+                -0.9,
+                0.36,
+                1.4
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RL Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-phantom",
+                    "index": 10
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RL Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-phantom",
+                    "index": 11
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Wheel RR",
+              "position": [
+                0.9,
+                0.36,
+                1.4
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "children": [
+                {
+                  "name": "Wheel RR Tire",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-phantom",
+                    "index": 12
+                  },
+                  "material": {
+                    "name": "Tire",
+                    "baseColor": [
+                      0.025,
+                      0.025,
+                      0.025,
+                      1
+                    ],
+                    "metallic": 0,
+                    "roughness": 0.9,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                },
+                {
+                  "name": "Wheel RR Rim",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "visible": true,
+                  "castShadows": true,
+                  "mesh": {
+                    "asset": "car-phantom",
+                    "index": 13
+                  },
+                  "material": {
+                    "name": "Rim",
+                    "baseColor": [
+                      0.75,
+                      0.76,
+                      0.78,
+                      1
+                    ],
+                    "metallic": 1,
+                    "roughness": 0.25,
+                    "emissive": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "emissiveStrength": 1,
+                    "normalScale": 1,
+                    "occlusionStrength": 1,
+                    "alphaCutoff": 0,
+                    "doubleSided": false,
+                    "unlit": false,
+                    "blend": "opaque"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Podium 1",
+      "position": [
+        -7,
+        0.12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.4,
+        0.24,
+        5.4
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium",
+        "baseColor": [
+          0.1,
+          0.1,
+          0.11,
+          1
+        ],
+        "metallic": 0.85,
+        "roughness": 0.25,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Podium Rim 1",
+      "position": [
+        -7,
+        0.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.6,
+        0.12,
+        5.6
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium Glow",
+        "baseColor": [
+          0.2,
+          0.6,
+          1,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.5,
+        "emissive": [
+          0.1,
+          0.45,
+          1
+        ],
+        "emissiveStrength": 2.5,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": true,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Spot 1",
+      "position": [
+        -6,
+        8,
+        3
+      ],
+      "rotation": [
+        -0.5550524826681753,
+        0.13245857451997292,
+        0.09007262278891306,
+        0.8162465253487807
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "light": {
+        "type": "spot",
+        "color": [
+          1,
+          0.95,
+          0.9
+        ],
+        "intensity": 90,
+        "range": 16,
+        "innerAngle": 22,
+        "outerAngle": 34,
+        "castShadows": true
+      }
+    },
+    {
+      "name": "Podium 2",
+      "position": [
+        0,
+        0.12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.4,
+        0.24,
+        5.4
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium",
+        "baseColor": [
+          0.1,
+          0.1,
+          0.11,
+          1
+        ],
+        "metallic": 0.85,
+        "roughness": 0.25,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Podium Rim 2",
+      "position": [
+        0,
+        0.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.6,
+        0.12,
+        5.6
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium Glow",
+        "baseColor": [
+          0.2,
+          0.6,
+          1,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.5,
+        "emissive": [
+          0.1,
+          0.45,
+          1
+        ],
+        "emissiveStrength": 2.5,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": true,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Spot 2",
+      "position": [
+        1,
+        8,
+        3
+      ],
+      "rotation": [
+        -0.5550524826681753,
+        0.13245857451997292,
+        0.09007262278891306,
+        0.8162465253487807
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "light": {
+        "type": "spot",
+        "color": [
+          1,
+          0.95,
+          0.9
+        ],
+        "intensity": 90,
+        "range": 16,
+        "innerAngle": 22,
+        "outerAngle": 34,
+        "castShadows": true
+      }
+    },
+    {
+      "name": "Podium 3",
+      "position": [
+        7,
+        0.12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.4,
+        0.24,
+        5.4
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium",
+        "baseColor": [
+          0.1,
+          0.1,
+          0.11,
+          1
+        ],
+        "metallic": 0.85,
+        "roughness": 0.25,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Podium Rim 3",
+      "position": [
+        7,
+        0.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.6,
+        0.12,
+        5.6
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium Glow",
+        "baseColor": [
+          0.2,
+          0.6,
+          1,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.5,
+        "emissive": [
+          0.1,
+          0.45,
+          1
+        ],
+        "emissiveStrength": 2.5,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": true,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Spot 3",
+      "position": [
+        8,
+        8,
+        3
+      ],
+      "rotation": [
+        -0.5550524826681753,
+        0.13245857451997292,
+        0.09007262278891306,
+        0.8162465253487807
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "light": {
+        "type": "spot",
+        "color": [
+          1,
+          0.95,
+          0.9
+        ],
+        "intensity": 90,
+        "range": 16,
+        "innerAngle": 22,
+        "outerAngle": 34,
+        "castShadows": true
+      }
+    },
+    {
+      "name": "Podium 4",
+      "position": [
+        14,
+        0.12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.4,
+        0.24,
+        5.4
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium",
+        "baseColor": [
+          0.1,
+          0.1,
+          0.11,
+          1
+        ],
+        "metallic": 0.85,
+        "roughness": 0.25,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Podium Rim 4",
+      "position": [
+        14,
+        0.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.6,
+        0.12,
+        5.6
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium Glow",
+        "baseColor": [
+          0.2,
+          0.6,
+          1,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.5,
+        "emissive": [
+          0.1,
+          0.45,
+          1
+        ],
+        "emissiveStrength": 2.5,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": true,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Spot 4",
+      "position": [
+        15,
+        8,
+        3
+      ],
+      "rotation": [
+        -0.5550524826681753,
+        0.13245857451997292,
+        0.09007262278891306,
+        0.8162465253487807
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "light": {
+        "type": "spot",
+        "color": [
+          1,
+          0.95,
+          0.9
+        ],
+        "intensity": 90,
+        "range": 16,
+        "innerAngle": 22,
+        "outerAngle": 34,
+        "castShadows": true
+      }
+    },
+    {
+      "name": "Podium 5",
+      "position": [
+        21,
+        0.12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.4,
+        0.24,
+        5.4
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium",
+        "baseColor": [
+          0.1,
+          0.1,
+          0.11,
+          1
+        ],
+        "metallic": 0.85,
+        "roughness": 0.25,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Podium Rim 5",
+      "position": [
+        21,
+        0.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.6,
+        0.12,
+        5.6
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium Glow",
+        "baseColor": [
+          0.2,
+          0.6,
+          1,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.5,
+        "emissive": [
+          0.1,
+          0.45,
+          1
+        ],
+        "emissiveStrength": 2.5,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": true,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Spot 5",
+      "position": [
+        22,
+        8,
+        3
+      ],
+      "rotation": [
+        -0.5550524826681753,
+        0.13245857451997292,
+        0.09007262278891306,
+        0.8162465253487807
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "light": {
+        "type": "spot",
+        "color": [
+          1,
+          0.95,
+          0.9
+        ],
+        "intensity": 90,
+        "range": 16,
+        "innerAngle": 22,
+        "outerAngle": 34,
+        "castShadows": true
+      }
+    },
+    {
+      "name": "Podium 6",
+      "position": [
+        28,
+        0.12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.4,
+        0.24,
+        5.4
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium",
+        "baseColor": [
+          0.1,
+          0.1,
+          0.11,
+          1
+        ],
+        "metallic": 0.85,
+        "roughness": 0.25,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Podium Rim 6",
+      "position": [
+        28,
+        0.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        5.6,
+        0.12,
+        5.6
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cylinder",
+        "args": [
+          0.5,
+          1,
+          40
+        ]
+      },
+      "material": {
+        "name": "Podium Glow",
+        "baseColor": [
+          0.2,
+          0.6,
+          1,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.5,
+        "emissive": [
+          0.1,
+          0.45,
+          1
+        ],
+        "emissiveStrength": 2.5,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": true,
+        "blend": "opaque"
+      }
+    },
+    {
+      "name": "Spot 6",
+      "position": [
+        29,
+        8,
+        3
+      ],
+      "rotation": [
+        -0.5550524826681753,
+        0.13245857451997292,
+        0.09007262278891306,
+        0.8162465253487807
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "light": {
+        "type": "spot",
+        "color": [
+          1,
+          0.95,
+          0.9
+        ],
+        "intensity": 90,
+        "range": 16,
+        "innerAngle": 22,
+        "outerAngle": 34,
+        "castShadows": true
+      }
+    },
+    {
+      "name": "Moon",
+      "position": [
+        0,
+        10,
+        5
+      ],
+      "rotation": [
+        -0.5257311089716336,
+        0,
+        0,
+        0.850650810297302
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "light": {
+        "type": "directional",
+        "color": [
+          0.5,
+          0.6,
+          1
+        ],
+        "intensity": 0.4,
+        "range": 12,
+        "innerAngle": 20,
+        "outerAngle": 30,
+        "castShadows": false
+      }
+    },
+    {
+      "name": "Header",
+      "position": [
+        0,
+        -46,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "top",
+        "order": 10,
+        "text": "CHOOSE YOUR FIRST CAR",
+        "fontSize": 30,
+        "fontFamily": "sans-serif",
+        "bold": true,
+        "color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "align": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.2,
+        "maxWidth": 0,
+        "outlineWidth": 2,
+        "outlineColor": [
+          0,
+          0,
+          0,
+          0.85
+        ]
+      }
+    },
+    {
+      "name": "Start Money",
+      "position": [
+        0,
+        -84,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "top",
+        "order": 10,
+        "text": "",
+        "fontSize": 16,
+        "fontFamily": "sans-serif",
+        "bold": false,
+        "color": [
+          1,
+          1,
+          1,
+          0.62
+        ],
+        "align": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.2,
+        "maxWidth": 0,
+        "outlineWidth": 2,
+        "outlineColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Info BG",
+      "position": [
+        300,
+        -330,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "shape2d": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 5,
+        "shape": "rectangle",
+        "width": 520,
+        "height": 360,
+        "cornerRadius": 12,
+        "sides": 6,
+        "closed": true,
+        "filled": true,
+        "fillColor": [
+          0.03,
+          0.035,
+          0.05,
+          0.6
+        ],
+        "strokeWidth": 0,
+        "strokeColor": [
+          1,
+          0.2,
+          0.25,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Car Count",
+      "position": [
+        60,
+        -178,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 10,
+        "text": "",
+        "fontSize": 16,
+        "fontFamily": "sans-serif",
+        "bold": true,
+        "color": [
+          1,
+          0.2,
+          0.25,
+          1
+        ],
+        "align": "left",
+        "verticalAlign": "middle",
+        "lineHeight": 1.2,
+        "maxWidth": 0,
+        "outlineWidth": 2,
+        "outlineColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Car Name",
+      "position": [
+        60,
+        -214,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 10,
+        "text": "",
+        "fontSize": 42,
+        "fontFamily": "sans-serif",
+        "bold": true,
+        "color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "align": "left",
+        "verticalAlign": "middle",
+        "lineHeight": 1.2,
+        "maxWidth": 0,
+        "outlineWidth": 2,
+        "outlineColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Car Blurb",
+      "position": [
+        60,
+        -252,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 10,
+        "text": "",
+        "fontSize": 17,
+        "fontFamily": "sans-serif",
+        "bold": false,
+        "color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "align": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.35,
+        "maxWidth": 470,
+        "outlineWidth": 2,
+        "outlineColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Car Numbers",
+      "position": [
+        60,
+        -330,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 10,
+        "text": "",
+        "fontSize": 14,
+        "fontFamily": "sans-serif",
+        "bold": false,
+        "color": [
+          1,
+          1,
+          1,
+          0.62
+        ],
+        "align": "left",
+        "verticalAlign": "middle",
+        "lineHeight": 1.2,
+        "maxWidth": 480,
+        "outlineWidth": 2,
+        "outlineColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Stat Top Label",
+      "position": [
+        60,
+        -380,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 10,
+        "text": "TOP SPEED",
+        "fontSize": 14,
+        "fontFamily": "sans-serif",
+        "bold": true,
+        "color": [
+          1,
+          1,
+          1,
+          0.62
+        ],
+        "align": "left",
+        "verticalAlign": "middle",
+        "lineHeight": 1.2,
+        "maxWidth": 0,
+        "outlineWidth": 2,
+        "outlineColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Stat Top",
+      "position": [
+        400,
+        -380,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "slider": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 20,
+        "interactable": false,
+        "value": 0.5,
+        "min": 0,
+        "max": 1,
+        "step": 0,
+        "width": 260,
+        "height": 12,
+        "color": [
+          0.16,
+          0.18,
+          0.22,
+          0.95
+        ],
+        "fillColor": [
+          1,
+          0.2,
+          0.25,
+          1
+        ],
+        "handleColor": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Stat Accel Label",
+      "position": [
+        60,
+        -418,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 10,
+        "text": "ACCELERATION",
+        "fontSize": 14,
+        "fontFamily": "sans-serif",
+        "bold": true,
+        "color": [
+          1,
+          1,
+          1,
+          0.62
+        ],
+        "align": "left",
+        "verticalAlign": "middle",
+        "lineHeight": 1.2,
+        "maxWidth": 0,
+        "outlineWidth": 2,
+        "outlineColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Stat Accel",
+      "position": [
+        400,
+        -418,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "slider": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 20,
+        "interactable": false,
+        "value": 0.5,
+        "min": 0,
+        "max": 1,
+        "step": 0,
+        "width": 260,
+        "height": 12,
+        "color": [
+          0.16,
+          0.18,
+          0.22,
+          0.95
+        ],
+        "fillColor": [
+          1,
+          0.2,
+          0.25,
+          1
+        ],
+        "handleColor": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Stat Handling Label",
+      "position": [
+        60,
+        -456,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "text2d": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 10,
+        "text": "HANDLING",
+        "fontSize": 14,
+        "fontFamily": "sans-serif",
+        "bold": true,
+        "color": [
+          1,
+          1,
+          1,
+          0.62
+        ],
+        "align": "left",
+        "verticalAlign": "middle",
+        "lineHeight": 1.2,
+        "maxWidth": 0,
+        "outlineWidth": 2,
+        "outlineColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Stat Handling",
+      "position": [
+        400,
+        -456,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "slider": {
+        "space": "screen",
+        "anchor": "top-left",
+        "order": 20,
+        "interactable": false,
+        "value": 0.5,
+        "min": 0,
+        "max": 1,
+        "step": 0,
+        "width": 260,
+        "height": 12,
+        "color": [
+          0.16,
+          0.18,
+          0.22,
+          0.95
+        ],
+        "fillColor": [
+          1,
+          0.2,
+          0.25,
+          1
+        ],
+        "handleColor": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Prev",
+      "position": [
+        -250,
+        70,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "button": {
+        "space": "screen",
+        "anchor": "bottom",
+        "order": 20,
+        "interactable": true,
+        "text": "<  Prev",
+        "fontSize": 18,
+        "bold": true,
+        "width": 150,
+        "height": 46,
+        "cornerRadius": 8,
+        "color": [
+          0.12,
+          0.13,
+          0.16,
+          0.92
+        ],
+        "textColor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "action": ""
+      }
+    },
+    {
+      "name": "Choose",
+      "position": [
+        0,
+        70,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "button": {
+        "space": "screen",
+        "anchor": "bottom",
+        "order": 20,
+        "interactable": true,
+        "text": "Choose This Car",
+        "fontSize": 20,
+        "bold": true,
+        "width": 280,
+        "height": 56,
+        "cornerRadius": 8,
+        "color": [
+          0.85,
+          0.12,
+          0.16,
+          0.95
+        ],
+        "textColor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "action": ""
+      }
+    },
+    {
+      "name": "Next",
+      "position": [
+        250,
+        70,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "button": {
+        "space": "screen",
+        "anchor": "bottom",
+        "order": 20,
+        "interactable": true,
+        "text": "Next  >",
+        "fontSize": 18,
+        "bold": true,
+        "width": 150,
+        "height": 46,
+        "cornerRadius": 8,
+        "color": [
+          0.12,
+          0.13,
+          0.16,
+          0.92
+        ],
+        "textColor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "action": ""
+      }
+    },
+    {
+      "name": "Back",
+      "position": [
+        -100,
+        -46,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "button": {
+        "space": "screen",
+        "anchor": "top-right",
+        "order": 20,
+        "interactable": true,
+        "text": "Back",
+        "fontSize": 18,
+        "bold": true,
+        "width": 140,
+        "height": 40,
+        "cornerRadius": 8,
+        "color": [
+          0.12,
+          0.13,
+          0.16,
+          0.92
+        ],
+        "textColor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "action": ""
+      }
+    },
+    {
+      "name": "Music",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "behaviours": [
+        {
+          "script": "MusicPlayer",
+          "enabled": true,
+          "overrides": {
+            "shuffle": 0
+          }
+        }
+      ],
+      "children": [
+        {
+          "name": "Neon Ignition",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 1,
+            "pitch": 1,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "bus": "music",
+            "clip": {
+              "asset": "song-neon-ignition",
+              "index": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Car Select",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "behaviours": [
+        {
+          "script": "CarSelect",
+          "enabled": true,
+          "overrides": {}
+        }
+      ]
+    }
+  ]
+}

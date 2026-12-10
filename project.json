@@ -1,0 +1,131 @@
+{
+  "format": "messier-project-folder",
+  "version": 1,
+  "name": "Redline Rivals",
+  "startScene": "scenes/Main Menu.messier",
+  "build": {
+    "title": "Redline Rivals",
+    "scenes": [
+      {
+        "id": "scenes/Main Menu.messier",
+        "enabled": true
+      },
+      {
+        "id": "scenes/Car Select.messier",
+        "enabled": true
+      },
+      {
+        "id": "scenes/Garage.messier",
+        "enabled": true
+      },
+      {
+        "id": "scenes/Harbor Loop.messier",
+        "enabled": true
+      },
+      {
+        "id": "scenes/Sunset Canyon.messier",
+        "enabled": true
+      },
+      {
+        "id": "scenes/Neon Heights.messier",
+        "enabled": true
+      }
+    ]
+  },
+  "input": {
+    "actions": [
+      {
+        "name": "throttle",
+        "type": "button",
+        "controls": [
+          "KeyW",
+          "ArrowUp",
+          "GamepadRightTrigger"
+        ]
+      },
+      {
+        "name": "brake",
+        "type": "button",
+        "controls": [
+          "KeyS",
+          "ArrowDown",
+          "GamepadLeftTrigger"
+        ]
+      },
+      {
+        "name": "steer",
+        "type": "axis",
+        "negative": [
+          "KeyA",
+          "ArrowLeft",
+          "GamepadLeftStickLeft",
+          "GamepadDpadLeft"
+        ],
+        "positive": [
+          "KeyD",
+          "ArrowRight",
+          "GamepadLeftStickRight",
+          "GamepadDpadRight"
+        ]
+      },
+      {
+        "name": "handbrake",
+        "type": "button",
+        "controls": [
+          "Space",
+          "GamepadWest"
+        ]
+      },
+      {
+        "name": "nitro",
+        "type": "button",
+        "controls": [
+          "ShiftLeft",
+          "ShiftRight",
+          "GamepadSouth"
+        ]
+      },
+      {
+        "name": "camera",
+        "type": "button",
+        "controls": [
+          "KeyC",
+          "GamepadNorth"
+        ]
+      },
+      {
+        "name": "reset",
+        "type": "button",
+        "controls": [
+          "KeyR",
+          "GamepadSelect"
+        ]
+      },
+      {
+        "name": "pause",
+        "type": "button",
+        "controls": [
+          "Escape",
+          "KeyP",
+          "GamepadStart"
+        ]
+      }
+    ]
+  },
+  "audio": {
+    "buses": [
+      {
+        "name": "music",
+        "volume": 0.8,
+        "muted": false,
+        "lowpass": 0
+      },
+      {
+        "name": "sfx",
+        "volume": 1,
+        "muted": false,
+        "lowpass": 0
+      }
+    ]
+  }
+}
